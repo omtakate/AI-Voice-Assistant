@@ -1,4 +1,4 @@
-# 🎙️ GUI AI Voice Assistant using Python
+# 🎙️ AI Voice Assistant using Python
 
 A desktop-based **AI Voice Assistant** built using **Python and Tkinter** that can listen to voice commands, respond using speech, control applications, open websites, and perform basic system automation.
 
